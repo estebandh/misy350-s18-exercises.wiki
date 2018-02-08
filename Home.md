@@ -5,3 +5,9 @@ Welcome to the misy350-s18-exercises wiki!
 `git clone`
 
 ## The following is a code block
+
+```
+git clone
+git pull
+git push
+```
