@@ -1,3 +1,5 @@
 Welcome to the misy350-s18-exercises wiki!
 
-#this is a heading
+# this is a heading
+
+`git clone`
